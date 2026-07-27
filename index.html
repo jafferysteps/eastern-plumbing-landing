@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eastern Plumbing Sales Co | Brooklyn NY Plumbing Supplies & Fixtures</title>
+    <meta name="description" content="Eastern Plumbing Sales Co is Brooklyn's leading plumbing supply house. Supplying contractors and homeowners with fixtures, pipe fittings, heaters, and hardware since 1996. Call (718) 648-5132.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body class="customer-view">
+
+    <!-- Pitch Mode Toggle Bar -->
+    <div id="pitch-banner" class="pitch-banner">
+        <div class="pitch-container">
+            <span class="pitch-tag"><i class="fa-solid fa-wand-magic-sparkles"></i> Pitch Mode</span>
+            <p class="pitch-text">Previewing custom landing page for <strong>Eastern Plumbing Sales Co (Brooklyn, NY)</strong>.</p>
+            <button id="toggle-pitch-btn" class="pitch-toggle-btn">
+                <i class="fa-solid fa-eye"></i> Switch to Customer View
+            </button>
+        </div>
+    </div>
+
+    <!-- Top Announcement Bar -->
+    <div class="top-announcement-bar">
+        <div class="container top-bar-flex">
+            <span class="location-tag"><i class="fa-solid fa-location-dot"></i> 2633 Coney Island Ave, Brooklyn, NY 11223</span>
+            <div class="header-phone">
+                <span>Brooklyn Parts Counter:</span>
+                <a href="tel:7186485132" class="phone-link"><i class="fa-solid fa-phone-volume"></i> (718) 648-5132</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="main-header">
+        <div class="container header-flex">
+            <div class="logo-area">
+                <a href="#hero" class="logo-text-link">
+                    <div class="logo-text">
+                        <span class="logo-text-primary">EASTERN PLUMBING</span>
+                        <span class="logo-text-secondary">SALES CO. | SUPPLY HOUSE</span>
+                    </div>
+                </a>
+            </div>
+            
+            <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            
+            <nav class="desktop-nav">
+                <!-- Dropdown 1: Materials -->
+                <div class="nav-dropdown">
+                    <a href="#services" class="dropdown-trigger">Pipes & Materials <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="#services"><i class="fa-solid fa-diagram-project"></i> Copper & Brass Fittings</a>
+                        <a href="#services"><i class="fa-solid fa-lines-leaning"></i> PVC & PEX Tubing</a>
+                        <a href="#services"><i class="fa-solid fa-screwdriver-wrench"></i> Professional Tools</a>
+                    </div>
+                </div>
+                
+                <!-- Dropdown 2: Showroom -->
+                <div class="nav-dropdown">
+                    <a href="#services" class="dropdown-trigger">Showroom & Fixtures <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="#services"><i class="fa-solid fa-sink"></i> Sinks & Vanities</a>
+                        <a href="#services"><i class="fa-solid fa-fire"></i> Water Heaters & Boilers</a>
+                    </div>
+                </div>
+
+                <a href="#guarantees">Guarantees</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#calculator">Instant Estimate</a>
+                <a href="#faq">FAQ</a>
+                <a href="#about">Why Us</a>
+            </nav>
+
+            <div class="header-cta">
+                <a href="#booking-form-anchor" class="btn btn-secondary">Request Quote</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-grid">
+            <div class="hero-info">
+                <span class="hero-pretitle">Serving Sheepshead Bay, Gravesend & NYC Contractors</span>
+                <h1>Brooklyn's Trusted Local Plumbing Supply House</h1>
+                <p class="hero-text-body">Get fast local counter service for commercial copper pipe fittings, custom brass adaptors, PEX tubes, residential water heaters, and designer bathroom vanities. Wholesale and retail trade accounts available.</p>
+                
+                <div class="hero-checklists">
+                    <div class="chk-item"><i class="fa-solid fa-circle-check"></i> Massive Inventory of Hard-to-Find Brass Fittings</div>
+                    <div class="chk-item"><i class="fa-solid fa-circle-check"></i> Custom Pipe Threading & Cutting Available on Site</div>
+                    <div class="chk-item"><i class="fa-solid fa-circle-check"></i> Direct Support Main Line: (718) 648-5132</div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="tel:7186485132" class="btn btn-primary btn-lg"><i class="fa-solid fa-phone"></i> Call (718) 648-5132</a>
+                    <a href="#calculator" class="btn btn-outline btn-lg">Browse Supply Rates <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Hero Form Block -->
+            <div class="hero-form-wrapper" id="booking-form-anchor">
+                <h3>Request Bulk Part Quote</h3>
+                <p>Submit your material manifest sheet online to receive immediate wholesale contractor pricing from our counter team.</p>
+                <form id="hero-schedule-form" action="https://formsubmit.co/cyed.jaffery@gmail.com" method="POST">
+                    <input type="hidden" name="_next" value="https://jafferysteps.github.io/eastern-plumbing-landing/">
+                    <input type="hidden" name="_subject" value="New Eastern Plumbing Sales Lead (Hero Form)">
+                    <div class="form-group">
+                        <label for="form-name">Company / Contractor Name *</label>
+                        <input type="text" id="form-name" name="Client Name" required class="form-control" placeholder="Acme Plumbing Corp">
+                    </div>
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="form-phone">Phone *</label>
+                            <input type="tel" id="form-phone" name="Client Phone" required class="form-control" placeholder="(718) 648-5132">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-zip">Zip Code *</label>
+                            <input type="text" id="form-zip" name="Client Zip Code" required class="form-control" placeholder="11223">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-service">Supply Category *</label>
+                        <select id="form-service" name="Supply Category" required class="form-control">
+                            <option value="">-- Select Material Class --</option>
+                            <option value="fittings">Copper Pipe & Brass Fittings</option>
+                            <option value="fixtures">Showroom Fixtures & Vanities</option>
+                            <option value="heaters">Boilers & Commercial Water Heaters</option>
+                            <option value="tools">Pro-Grade Tools & Accessories</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-secondary btn-block">Submit Quote Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantees Section -->
+    <section class="guarantees-section" id="guarantees">
+        <div class="container">
+            <div class="section-title-wrapper text-center">
+                <span class="section-subtitle">Our Commitments</span>
+                <h2>Wholesale Standards & Stock Guarantees</h2>
+                <p class="section-desc">We back all of our commercial and residential hardware distributions with manufacturer warranty protections.</p>
+            </div>
+
+            <div class="guarantees-grid">
+                <!-- Card 1 -->
+                <div class="guarantee-card">
+                    <div class="guarantee-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Commercial Durability</h3>
+                    <p>We source only ASTM certified copper pipe runs and lead-free solid brass fittings to ensure structural building compliance.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="guarantee-card card-highlight">
+                    <div class="guarantee-icon"><i class="fa-solid fa-award"></i></div>
+                    <h3>Contractor Price Match</h3>
+                    <p>We guarantee to match any local Brooklyn hardware center's wholesale invoice rates on bulk copper pipe orders.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="guarantee-card">
+                    <div class="guarantee-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <h3>Rapid Job Site Dispatch</h3>
+                    <p>We coordinate local delivery for bulk project packages directly to building sites throughout Brooklyn and Queens.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3-Step Service Process Section -->
+    <section class="process-section" id="process">
+        <div class="container">
+            <div class="section-title-wrapper text-center">
+                <span class="section-subtitle">How We Settle Manifests</span>
+                <h2>Our Simple ordering Process</h2>
+                <p class="section-desc">Acquiring bulk plumbing parts or residential fixtures is straightforward with our team.</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-card">
+                    <div class="process-icon-circle"><i class="fa-solid fa-file-invoice"></i></div>
+                    <h3>1. Share Manifest</h3>
+                    <p>Submit your project's blueprint counts or parts list online or bring it directly to our Coney Island Ave counter.</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-icon-circle"><i class="fa-solid fa-calculator"></i></div>
+                    <h3>2. Dynamic pricing</h3>
+                    <p>We apply wholesale volume discount rates and coordinate custom cut sizing or specific brand sourcing.</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-icon-circle"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                    <h3>3. Fast Hand-off</h3>
+                    <p>Pick up your pre-packed palette order directly at our Gravesend counter, or choose local site delivery options.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Services Grid -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-title-wrapper text-center">
+                <span class="section-subtitle">Warehouse Capabilities</span>
+                <h2>Dedicated Trade Supply Services</h2>
+                <p class="section-desc">Eastern Plumbing Sales Co serves building developers, local master plumbers, and residential DIYers.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-card-header">
+                        <div class="service-icon-circle"><i class="fa-solid fa-boxes-stacked"></i></div>
+                        <h3>Plumbing Supply Counter</h3>
+                    </div>
+                    <p>Fully stocked counter featuring brass fittings, water shutoff valves, expansion tanks, and copper couplings.</p>
+                    <ul class="srv-points">
+                        <li><i class="fa-solid fa-check"></i> ASTM Certified Copper Runs</li>
+                        <li><i class="fa-solid fa-check"></i> Lead-Free Solid Brass Fittings</li>
+                        <li><i class="fa-solid fa-check"></i> Boiler Controls & Regulators</li>
+                    </ul>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-card-header">
+                        <div class="service-icon-circle"><i class="fa-solid fa-sink"></i></div>
+                        <h3>Designer Fixtures Showroom</h3>
+                    </div>
+                    <p>Browse premium faucets, modern vanities, durable ceramic toilets, and luxury shower heads in Sheepshead Bay.</p>
+                    <ul class="srv-points">
+                        <li><i class="fa-solid fa-check"></i> Premium Sinks & Vanities</li>
+                        <li><i class="fa-solid fa-check"></i> Water-Saving Fixtures</li>
+                        <li><i class="fa-solid fa-check"></i> Luxury Brand Sourcing</li>
+                    </ul>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-card-header">
+                        <div class="service-icon-circle"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                        <h3>Contractor Trade Accounts</h3>
+                    </div>
+                    <p>Save on material manifests with custom trade accounts, bulk pricing schedules, and dedicated account billing.</p>
+                    <ul class="srv-points">
+                        <li><i class="fa-solid fa-check"></i> Bulk Material Discounting</li>
+                        <li><i class="fa-solid fa-check"></i> Pipe Cut & Thread Services</li>
+                        <li><i class="fa-solid fa-check"></i> Direct Account Managers</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-title-wrapper text-center">
+                <span class="section-subtitle">Testimonials</span>
+                <h2>What Our Clients Say</h2>
+                <p class="section-desc">Read testimonials from Brooklyn plumbing contractors and residential building owners.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <!-- Review 1 -->
+                <div class="testimonial-card card-highlight">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="test-text">"Eastern Plumbing Sales Co is our go-to supply house in Brooklyn. They always have the hard-to-find brass fittings and copper pipes in stock. Highly recommended for local contractors!"</p>
+                    <div class="test-author">- Brooklyn Plumbing Contractor</div>
+                </div>
+                <!-- Review 2 -->
+                <div class="testimonial-card">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="test-text">"Excellent service and advice. The counter staff helped me select the right replacement valves and structural components for my residential boiler project. Fair retail prices."</p>
+                    <div class="test-author">- Homeowner, Sheepshead Bay</div>
+                </div>
+                <!-- Review 3 -->
+                <div class="testimonial-card">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="test-text">"Best supply shop on Coney Island Ave. Quick service at the counter, wholesale contractor accounts, and high-quality plumbing fixtures in their showroom."</p>
+                    <div class="test-author">- General Contractor, Gravesend</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estimate Section -->
+    <section class="calculator-section" id="calculator">
+        <div class="container">
+            <div class="section-title-wrapper text-center">
+                <span class="section-subtitle">Pricing Sheet</span>
+                <h2>Estimate Your Plumbing Supply Sizing</h2>
+                <p class="section-desc">Select the required materials and fittings to build a baseline order quote estimate.</p>
+            </div>
+
+            <div class="calculator-card">
+                <div class="calc-grid">
+                    <div class="calc-options">
+                        <h3>1. Select Materials</h3>
+                        
+                        <div class="calc-block">
+                            <label class="calc-dropdown-label" for="calc-pipes"><i class="fa-solid fa-diagram-project"></i> Tubing & Pipe Sizing</label>
+                            <select id="calc-pipes" name="Pipe Selection" class="form-control calc-select-field">
+                                <option value="0" data-name="No Tubing Selected">-- Select Tubing Runs --</option>
+                                <option value="120" data-name="100ft PEX Tubing Run (1/2 inch)">100ft PEX Tubing Run ($120)</option>
+                                <option value="350" data-name="Bulk Copper Pipe Bundle (10pcs 10ft)">Copper Pipe Bundle ($350)</option>
+                            </select>
+                        </div>
+
+                        <div class="calc-block">
+                            <label class="calc-dropdown-label" for="calc-fixtures"><i class="fa-solid fa-sink"></i> Showroom Fixture Sizing</label>
+                            <select id="calc-fixtures" name="Fixture Selection" class="form-control calc-select-field">
+                                <option value="0" data-name="No Showroom Fixture Selected">-- Select Fixture Category --</option>
+                                <option value="450" data-name="Modern Ceramic Vanity Set">Ceramic Bathroom Vanity Set ($450)</option>
+                                <option value="950" data-name="Commercial Gas Water Heater Unit">Commercial Gas Water Heater ($950)</option>
+                            </select>
+                        </div>
+
+                        <!-- Guide and Trust Seals -->
+                        <div class="calc-guide-box">
+                            <h4><i class="fa-solid fa-circle-info"></i> Sizing Guideline:</h4>
+                            <ol class="calc-steps">
+                                <li>Select pipeline materials or showroom items above.</li>
+                                <li>Review the dynamically updated wholesale estimate baseline.</li>
+                                <li>Submit the manifest using the sidebar to receive contractor discounts.</li>
+                            </ol>
+                            <div class="calc-badges">
+                                <div class="badge-item"><i class="fa-solid fa-lock"></i> Fixed Quote Policies</div>
+                                <div class="badge-item"><i class="fa-solid fa-bolt"></i> Local Brooklyn Sourcing</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="calc-summary">
+                        <div class="summary-box">
+                            <h4>Wholesale Baseline</h4>
+                            <div class="price-val">$<span id="calc-total">0</span></div>
+                            <p class="summary-disclaimer">*Volume accounts receive further discount brackets. Final taxes and cut sizing costs settled at delivery check.</p>
+                            
+                            <h5>Selected Items:</h5>
+                            <ul id="calc-selected-list" class="summary-list">
+                                <li class="empty-msg">No materials selected</li>
+                            </ul>
+                            
+                            <hr class="calc-hr">
+                            
+                            <div class="calc-lead-form">
+                                <h5>Submit Manifest Sizing</h5>
+                                <form id="calc-booking-form" action="https://formsubmit.co/cyed.jaffery@gmail.com" method="POST">
+                                    <input type="hidden" name="_next" value="https://jafferysteps.github.io/eastern-plumbing-landing/">
+                                    <input type="hidden" name="_subject" value="New Eastern Plumbing Sales Lead (Calculator Form)">
+                                    <input type="hidden" name="Selected Materials" id="calc-selected-hidden" value="None">
+                                    <div class="form-group">
+                                        <input type="text" id="calc-name" name="Lead Name" placeholder="Contact Name" required class="form-control calc-input">
+                                    </div>
+                                    <div class="form-group">
+                                        <input type="tel" id="calc-phone" name="Lead Phone" placeholder="Phone Number" required class="form-control calc-input">
+                                    </div>
+                                    <button type="submit" class="btn btn-prominent btn-block">Request Trade Discount</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="about" class="why-us-section">
+        <div class="container why-us-grid">
+            <div class="why-us-info">
+                <span class="section-subtitle">Local Inventory Authority</span>
+                <h2>Brooklyn's Premier Contractor Trade Supplier</h2>
+                <p>At Eastern Plumbing Sales Co, we supply developers, contractors, and local master plumbers with premium-grade commercial copper pipe networks, custom brass adaptors, and high-efficiency residential water heaters.</p>
+                
+                <div class="trust-pill-list">
+                    <div class="trust-pill-new">
+                        <h4><i class="fa-solid fa-warehouse"></i> Massive Brooklyn Warehouse</h4>
+                        <p>Fully stocked with commercial pipe fittings, plumbing adaptors, expansion tanks, and replacement hardware.</p>
+                    </div>
+                    <div class="trust-pill-new">
+                        <h4><i class="fa-solid fa-id-card-clip"></i> Trade Contractor Advantages</h4>
+                        <p>Custom trade terms, credit lines, manifest billing support, and direct counter service in Gravesend.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="why-us-graphics">
+                <div class="stat-container">
+                    <div class="stat-item">
+                        <span class="stat-num">30+ Yrs</span>
+                        <span class="stat-lbl">Serving Sheepshead Bay</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">10k+</span>
+                        <span class="stat-lbl">Inventory Items Stocked</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workmanship Section -->
+    <section class="media-cta-section">
+        <div class="container media-grid">
+            <div class="media-image-box">
+                <img src="assets/tech_repair.png" alt="Eastern Plumbing Sales Co supply counter components" class="realistic-img">
+            </div>
+            <div class="media-content-box">
+                <span class="section-subtitle">Expert Pipe Sizing</span>
+                <h2>Custom Pipe Cutting & Threading Services</h2>
+                <p>Do not waste valuable job site hours cut-sizing copper or threading black iron pipe manually. Eastern Plumbing Sales Co operates heavy-duty in-house mechanical cutting and threading machinery. Simply submit your manifest specs and pick them up fully prepped.</p>
+                <div class="bullet-list-bold">
+                    <div class="b-item"><i class="fa-solid fa-circle-check"></i> Standard NPT Pipe Threading</div>
+                    <div class="b-item"><i class="fa-solid fa-circle-check"></i> Precision Sized Copper & Steel Cuts</div>
+                    <div class="b-item"><i class="fa-solid fa-circle-check"></i> Ready-for-Assembly Manifest Bundles</div>
+                </div>
+                <a href="#booking-form-anchor" class="btn btn-primary btn-lg">Submit Manifest Specs</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-title-wrapper text-center">
+                <span class="section-subtitle">FAQ</span>
+                <h2>Frequently Asked Questions</h2>
+                <p class="section-desc">Find quick answers to common questions about plumbing parts, custom cuts, and trade accounts.</p>
+            </div>
+
+            <div class="faq-accordion">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item">
+                    <button class="faq-question">Are you open to the public? <i class="fa-solid fa-plus"></i></button>
+                    <div class="faq-answer">
+                        <p>Yes, we serve both retail residential customers and trade contractors. Our Coney Island Ave sales counter is fully open for public hardware walkthroughs.</p>
+                    </div>
+                </div>
+                <!-- FAQ Item 2 -->
+                <div class="faq-item">
+                    <button class="faq-question">Do you offer credit terms for plumbing businesses? <i class="fa-solid fa-plus"></i></button>
+                    <div class="faq-answer">
+                        <p>Yes, we offer custom contractor trade account packages with net credit lines, manifest invoice options, and high-volume billing discounts.</p>
+                    </div>
+                </div>
+                <!-- FAQ Item 3 -->
+                <div class="faq-item">
+                    <button class="faq-question">Do you perform custom pipe cuts? <i class="fa-solid fa-plus"></i></button>
+                    <div class="faq-answer">
+                        <p>Yes, we provide in-house pipe cutting and NPT mechanical threading services for copper, brass, steel, and black iron pipe lines based on your specifications.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Eastern Plumbing Sales Co.</h3>
+                <p style="margin-bottom: 20px;">Your trusted local supplier of quality plumbing fixtures, hardware, and trade parts in Brooklyn.</p>
+            </div>
+            <div>
+                <h4>Contact Details</h4>
+                <p><i class="fa-solid fa-location-dot"></i> 2633 Coney Island Ave, Brooklyn, NY 11223</p>
+                <p><i class="fa-solid fa-phone"></i> Parts Desk: (718) 648-5132</p>
+            </div>
+            <div>
+                <h4>Product Lines</h4>
+                <p>Copper & Brass Fittings</p>
+                <p>Luxury Sinks & Vanities</p>
+                <p>Wholesale Water Heaters</p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Eastern Plumbing Sales Co. All rights reserved. Brooklyn NY Trade Supplier.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Script -->
+    <script src="index.js"></script>
+</body>
+</html>
